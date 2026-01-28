@@ -1,0 +1,50 @@
+,UMAPDIM3ROT1,UMAPDIM3ROT2,UMAPDIM3ROT3,hex color
+Personality: Traditional Introvert vs Hipster Extravert,0.186123269,0.102978256,-0.198530381,#fef65b
+Personality: Female Vegetarian vs Male Meat Eater,-0.205162381,-1.624784898,0.240606107,#fef65b
+Personality: Affluent Urban vs Moneyless Rural,-0.875387431,0.279420561,-0.183257327,#fef65b
+Personality: Health-Conscious Midlife vs Indulgent Youngster,-0.554491979,-0.177769486,-0.740470675,#fef65b
+Personality: With Children vs Without Children,1.46593118,-0.553404726,0.703860033,#fef65b
+Age: 30-60 Years,-0.728224222,0.179779313,-0.727594108,#fef65b
+Age: 12-18 Years,1.637895105,-0.733079276,0.354779329,#fef65b
+Age: 20-29 Years,-0.040660145,0.031998602,0.019901552,#fef65b
+Season: Summer,-0.202035037,-0.313327007,0.234666571,#5b8ffe
+Season: Winter,0.623654451,-0.391874777,-0.938022411,#5b8ffe
+Week: Weekend,0.756131809,0.266885322,0.020685681,#5b8ffe
+Week: Weekday,-0.297203425,-1.09171181,-0.333339659,#5b8ffe
+Time of Day: Morning,0.268939902,-1.325017162,-1.160515369,#5b8ffe
+Time of Day: Evening,-0.483946912,1.034489207,-0.141093064,#5b8ffe
+Time of Day: Noon,-0.08086628,-0.814583756,0.551069321,#5b8ffe
+Companionship: With Friends or Family,0.895065292,0.362971083,0.409155423,#5b8ffe
+Companionship: Alone,-0.59036168,-0.882497428,-0.506103996,#5b8ffe
+Location: Work/University,-0.94868256,-0.58002854,-0.425004465,#5b8ffe
+Location: At Home or Someone’s Home,1.204150521,0.268058253,0.564199202,#5b8ffe
+Location: Leisure,0.324280144,-0.446354986,-0.410030072,#5b8ffe
+Location: Outdoors,0.172509083,0.690971613,-0.198844009,#5b8ffe
+Activity: Sports or Work Break (Lunch),-0.750901496,-0.042413187,-0.905150405,#5b8ffe
+Activity: Social Moment (Celebration/Apéritif),0.604306948,1.052570026,0.585785619,#5b8ffe
+Activity: Breakfast or Snack,0.79126956,-1.072164753,-0.608843877,#5b8ffe
+"Activity: Daily Routines (TV, Internet)",0.096781577,-0.420671561,0.348315571,#5b8ffe
+Activity: Relaxing or Calming,-0.401815666,-0.468909616,0.375836788,#5b8ffe
+Activity: Student Working,-0.028044211,-0.673023268,0.131611495,#5b8ffe
+"Taste: Sophisticated, Acidic, Spicy, Herbal",-0.77489877,1.268879858,-0.22887381,#81fe5b
+"Taste: Fruity, Nutritious, Thick, Colored",0.982686281,-1.084370141,-0.0137758,#81fe5b
+"Taste: Natural, Light vs Artificial, Sweet",-0.699003276,-1.142263512,-0.656608251,#81fe5b
+"Ingredient: Sugar (Sweet, Color Present)",1.19346326,0.144042596,0.864587445,#81fe5b
+"Ingredient: Antioxidants, Vitamins, Minerals, Real Fruit",-0.69878458,-0.533235406,-1.238634489,#81fe5b
+Ingredient: Caffeine,-0.928412735,0.7701456,0.068783453,#81fe5b
+"Product Packaging: Unhealthy, Polluted, Processed, Artificial",0.233136037,0.74578709,0.90240174,#cb5bfe
+"Product Packaging: Rudimentary, Low-End",0.307716115,-0.051095558,0.459293959,#cb5bfe
+Product Packaging: Childish,1.529129698,-1.346377922,0.489759605,#cb5bfe
+Product Packaging: Impractical,-0.219507361,0.230988178,0.547259993,#cb5bfe
+Product Packaging: Conventional vs Iconic,-0.207936548,-0.542841071,0.013549692,#cb5bfe
+"Brand: Local, Artisanal",-0.484002949,-0.704718021,-0.817548359,#cb5bfe
+"Brand: Old-Fashioned, Low-End",0.608089679,-0.405910632,0.597748175,#cb5bfe
+"Brand: Modern, Elitist",-1.35686748,-0.16670448,0.043469612,#cb5bfe
+Channel: Going Out,0.181097638,1.08136965,0.123687198,#5be1fe
+Channel: Leisure On-The-Go,0.25127013,-0.492834676,0.429691517,#5be1fe
+Channel: Retail,0.020685536,-0.384493036,0.590966795,#5be1fe
+Channel: Organic Retail,-0.632176912,-1.220437541,-0.431134991,#5be1fe
+"Need: Healthy Habits, Well-Being, Performance Fuel, Focus Fuel",-0.878561017,-0.157966256,-1.492981766,#a2fe5b
+"Need: Shared Refreshment, Routine, Escape",-0.258639072,-0.355958397,0.065578488,#a2fe5b
+"Need: My Treat, Social Indulgence",1.175125212,0.005154575,0.387405984,#a2fe5b
+"Need: Mood Boost, Self-Care Sips",-0.00940218,-0.239505519,-0.238349144,#a2fe5b

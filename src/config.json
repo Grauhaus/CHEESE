@@ -1,0 +1,123 @@
+{
+    "LEVEL_1": {
+        "1. CSD": "#ff0000",
+        "2. FRUIT and TEA based": "#0000ff",
+        "3. Water and Functional": "#00ff00"
+    },
+    "LEVEL_2": {
+        "1.1 Sweet cloudy CSD's": "#ff00db",
+        "1.2 Adult CSD's": "#ffdb00",
+        "1.3 Clear CSD's": "#ff0000",
+        "2.1 Fruit based": "#4900ff",
+        "2.2 Tea based": "#00ff92",
+        "3.1 Water centric": "#49ff00",
+        "3.2 Functional": "#0092ff"
+    },
+    "LEVEL_3": {
+        "1.1.1 Cola's": "#0092ff",
+        "1.1.2 Fruit CSD's": "#00ffff",
+        "1.2.1 Adult CSD's": "#ff6d00",
+        "1.3.1 Clear CSD's": "#ff0000",
+        "2.1.1 Juice and juice drinks": "#00ff24",
+        "2.1.2 FB still": "#00ff92",
+        "2.2.1 Black Tea/sweet": "#b6ff00",
+        "2.2.2 Green": "#4900ff",
+        "2.2.3 Infusion": "#0024ff",
+        "2.2.4 Regress": "#b600ff",
+        "3.1.1 Water centric Hybrid": "#ff00db",
+        "3.1.2 Water centric AFB": "#ff006d",
+        "3.1.3 Water centric base": "#ffdb00",
+        "3.2.1 Functional": "#49ff00"
+    },
+    "LEVEL_4": {
+        "1.1.1.1 Cola's": "#00ffdb",
+        "1.1.2.1 Fruit CSD's": "#00ff92",
+        "1.2.1.1 Adult Fruit": "#ff4900",
+        "1.2.1.2 Adult BTG": "#49ff00",
+        "1.3.1.1 Clear General": "#ff0000",
+        "1.3.1.2 Clear Premium": "#0000ff",
+        "2.1.1.1 Juice and juice drinks": "#00ff00",
+        "2.1.2.1 FB still": "#00ff49",
+        "2.2.1.1 Black Tea/sweet": "#ffdb00",
+        "2.2.2.1 Green": "#0049ff",
+        "2.2.3.1 Infusion": "#00dbff",
+        "2.2.4.1 Regress": "#4900ff",
+        "3.1.1.1 Water centric adult energy sparkling": "#ff00db",
+        "3.1.1.1 Water centric adult flavoured sparkling": "#db00ff",
+        "3.1.2.1 AFB": "#ff0049",
+        "3.1.3.1 Sparkling Flavoured water": "#dbff00",
+        "3.1.3.2 Sparkling Plain water": "#ff0092",
+        "3.1.3.3 Still Flavoured": "#ff9200",
+        "3.1.3.4 Still Plain": "#0092ff",
+        "3.2.1.1 Sport": "#92ff00",
+        "3.2.1.2 Energy": "#9200ff"
+    },
+    "OCTANT_INFO": {
+        "+X+Y+Z": {
+            "label": "Oct 1. Our guilty weekend family celebration",
+            "labelColor": "#000000",
+            "octantColor": "#c202fa"
+        },
+        "-X+Y+Z": {
+            "label": "Oct 2. Bitter urban outing",
+            "labelColor": "#000000",
+            "octantColor": "#d2d1a1"
+        },
+        "+X-Y+Z": {
+            "label": "Oct 3. Our children's leisure snacking",
+            "labelColor": "#000000",
+            "octantColor": "#fd50eb"
+        },
+        "-X-Y+Z": {
+            "label": "Oct 4. Daytime herbal relaxation haven",
+            "labelColor": "#000000",
+            "octantColor": "#f99a61"
+        },
+        "+X+Y-Z": {
+            "label": "Oct 5. Juicy moodboost sip",
+            "labelColor": "#000000",
+            "octantColor": "#fdeb50"
+        },
+        "-X+Y-Z": {
+            "label": "Oct 6. My urban recharge",
+            "labelColor": "#000000",
+            "octantColor": "#aaee17"
+        },
+        "+X-Y-Z": {
+            "label": "Oct 7. Nutritious breakfast and snack",
+            "labelColor": "#000000",
+            "octantColor": "#ffa71f"
+        },
+        "-X-Y-Z": {
+            "label": "Oct 8. My weekday healthy refreshment",
+            "labelColor": "#000000",
+            "octantColor": "#5cd2f8"
+        }
+    },
+    "AXES_INFO": {
+        "+X": {
+            "label": "AXIS 1+ Indulging celebration with family",
+            "color": "#000000"
+        },
+        "-X": {
+            "label": "AXIS 1- Affluent urban sophistication",
+            "color": "#000000"
+        },
+        "+Y": {
+            "label": "AXIS 2+ Fizzy evening out",
+            "color": "#00ff00"
+        },
+        "-Y": {
+            "label": "AXIS 2- Morning relaxing haven",
+            "color": "#00ff00"
+        },
+        "+Z": {
+            "label": "AXIS 3+ Artificial & sugary",
+            "color": "#0000ff"
+        },
+        "-Z": {
+            "label": "AXIS 3- Healthy routine fuel",
+            "color": "#0000ff"
+        }
+    }
+}
